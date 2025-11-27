@@ -1,0 +1,78 @@
+﻿* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.BackgroundImg {
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+    margin: 0px;
+    padding: 0px;
+    height: 100%;
+    width: 100%;
+    z-index: -999999;
+    position: fixed;
+    background-image: url(../Image/Quanzhou.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#Navbar {
+    box-shadow: rgb(4 17 29 / 50%) 0px 0px 8px 0px;
+    height: 72px;
+    line-height: 72px;
+    position: sticky;
+    top: 0px;
+    z-index: 110;
+    background-color: rgba(0,55,110,1);
+}
+
+.NavbarLeft {
+    width: 28%;
+    height: 72px;
+    float: left;
+}
+
+.NavbarImage {
+    padding-left: 5%;
+    width: 72px;
+    float: left;
+}
+
+.NavbarLeft a {
+    font-size: 20px;
+    font-family: "微软雅黑";
+    font-weight: bold;
+    color: #eeeeee;
+    text-decoration: none;
+}
+
+#Content {
+    width: 100%;
+    height: auto;
+}
+
+#Foot {
+    width: 100%;
+    height: auto;
+    padding-top: 48px;
+    font-size: 16px;
+    background: rgba(0,55,110,0.90);
+}
+
+    #Foot li {
+        list-style: none;
+        height: 24px;
+        line-height: 24px;
+    }
+
+    #Foot a {
+        color: #eeeeee;
+        text-decoration: none;
+    }
+
+        #Foot a:hover {
+            color: #dddddd;
+            text-decoration: underline;
+        }

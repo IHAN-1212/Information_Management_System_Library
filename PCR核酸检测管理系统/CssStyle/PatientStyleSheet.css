@@ -1,0 +1,55 @@
+﻿* {
+    margin: 0px;
+    padding: 0px;
+}
+
+#Cont {
+    height: auto;
+}
+
+    #Cont .left {
+        width: 280px;
+        height: 100%;
+        float: left;
+    }
+
+    #Cont .right {
+        height:auto;
+    }
+
+.UpdateCode {
+    width: 600px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.Adiv {
+    width: 280px;
+    height: 112px;
+    float: left;
+    background: rgba(200,200,200,0.75);
+    padding-top: 35px;
+    color: #000000;
+    text-decoration: none;
+    box-sizing: border-box;
+    transition: all 1s;
+    border-bottom: 1px solid #000000;
+}
+
+    .Adiv:hover {
+        width: 280px;
+        height: 112px;
+        color: #dddddd;
+        text-decoration: underline;
+        background-color: rgba(0,55,110,0.90);
+    }
+
+    .Adiv h2 {
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .Adiv span {
+        font-size: 14px;
+    }

@@ -1,0 +1,49 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage2.master.cs" Inherits="MasterPage2" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <title></title>
+    <link rel="stylesheet" type="text/css" href="../CssStyle/Master2StyleSheet.css" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+        <title>母版页</title>
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    
+    <div>
+        <div id="Navbar">
+            <div class="NavbarLeft">
+                <asp:Image ID="Image1" runat="server" CssClass="NavbarImage" Height="72" Width="72" ImageUrl="~/Image/PCR.png"/>
+                <asp:ContentPlaceHolder id="ContentPlaceHolderAText" runat="server">
+                    XXX信息管理系统
+                </asp:ContentPlaceHolder>
+            </div>
+            <div class="NavbarRight">
+                <asp:Label ID="Label1" runat="server" Text="当前登录:" ForeColor="#EEFFFF" Font-Bold="True"></asp:Label>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolderUser" runat="server"></asp:ContentPlaceHolder>
+                <a Runat="Server" onserverclick="A_ServerClick" CausesValidation="False">退出登录</a>
+            </div>
+        </div>
+        <div id="Content"><asp:ContentPlaceHolder id="ContentPlaceHolderContent" runat="server">
+            
+        </asp:ContentPlaceHolder></div>
+        <div id="Foot">
+            <div style="width:80%;height:72px;line-height:72px;margin:0 auto;color:#eeeeee;font-size:12px;">
+                <div style="float:left;">
+                    <p>© 2019 - <!-- -->2022<!-- --> Xmas Networks, Inc</p>
+                </div>
+                <div style="float:right;">
+                    <a href="#">隐私策略</a>&nbsp;&nbsp;&nbsp;
+                    <a href="#">服务条款</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>
+

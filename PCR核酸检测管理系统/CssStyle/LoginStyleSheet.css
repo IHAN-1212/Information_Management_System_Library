@@ -1,0 +1,58 @@
+﻿* {
+    margin: 0px;
+    padding: 0px;
+}
+
+#Cont {
+    height: 500px;
+    padding-top: 100px;
+}
+
+.LoginBlock {
+    width: 65%;
+    height: 350px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.4);
+    padding-top: 42px;
+    box-sizing: border-box;
+    transition: all 2s;
+}
+
+    .LoginBlock:hover {
+        background: rgba(255,255,255,0.85);
+    }
+
+    .LoginBlock #table {
+        width: 70%;
+        margin: 0 auto;
+        font-size: 20px;
+    }
+        .LoginBlock #table table{
+            width:260px;
+        }
+
+        .LoginBlock #table tr {
+            height: 42px;
+            line-height: 42px;
+        }
+
+        .LoginBlock #table a {
+            color: rgba(0,49,83,1);
+            font-size: 12px;
+            text-decoration: none;
+            transition: all 2s;
+        }
+
+            .LoginBlock #table a:hover {
+                color: rgba(76,0,9,1);
+                text-decoration: underline;
+            }
+
+.LoginBlock #table tr .left {
+    text-align: right;
+    font-weight: 600;
+}
+
+        .LoginBlock #table tr .right {
+            padding-left: 20px;
+        }

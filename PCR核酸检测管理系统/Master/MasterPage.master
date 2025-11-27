@@ -1,0 +1,101 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title></title>
+    <link rel="stylesheet" type="text/css" href="../CssStyle/Master1StyleSheet.css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+        <title>母版页</title>
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <div>
+            <div id="Navbar">
+                <div class="NavbarLeft">
+                    <asp:Image ID="Image1" runat="server" CssClass="NavbarImage" Height="72" Width="72" ImageUrl="~/Image/PCR.png" />
+                    <a href="Index.aspx">
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolderAText" runat="server">
+                            XXX信息管理系统
+                        </asp:ContentPlaceHolder>
+                    </a>
+                </div>
+            </div>
+            <div class="BackgroundImg"></div>
+            <div id="Content">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolderContent" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+            <div id="Foot">
+                <div style="width: 80%; height: 180px; margin: 0 auto; border-top: 1px solid #cccccc; color: #eeeeee; font-size: 12px;">
+                    <div style="width: 30%; float: left; font-size: 24px; text-align: center; line-height: 150px; display: block;">
+                        PCR Test Management System
+                    </div>
+                    <div style="width: 70%; float: right;">
+                        <table style="width: 80%; height: 80%; margin: 0 auto; margin-top: 2%; font-size: 13px;">
+                            <tbody>
+                                <tr style="font-size: 16px; font-weight: bold; height: 32px; line-height: 32px;">
+                                    <td>所在位置</td>
+                                    <td>关于政策</td>
+                                    <td>公众管理</td>
+                                    <td>关于医院</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <ul>
+                                            <li><a href="#">通讯地址</a></li>
+                                            <li><a href="#">邮箱地址</a></li>
+                                            <li><a href="#">联系电话</a></li>
+                                            <li></li>
+                                        </ul>
+                                    </td>
+                                    <td>
+                                        <ul>
+                                            <li><a href="#">闽ICP备号</a></li>
+                                            <li><a href="#">闽卫网审字号</a></li>
+                                            <li><a href="#">闽公网安备号</a></li>
+                                            <li><a href="#">工信部链接</a></li>
+                                        </ul>
+                                    </td>
+                                    <td>
+                                        <ul>
+                                            <li><a href="#">登录</a></li>
+                                            <li><a href="#">注册</a></li>
+                                            <li><a href="#">注销</a></li>
+                                            <li></li>
+                                        </ul>
+                                    </td>
+                                    <td>
+                                        <ul>
+                                            <li><a href="#">官方微信</a></li>
+                                            <li><a href="#">官方微博</a></li>
+                                            <li></li>
+                                            <li></li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div style="width: 80%; height: 72px; line-height: 72px; margin: 0 auto; border-top: 1px solid #cccccc; color: #eeeeee; font-size: 12px;">
+                    <div style="float: left;">
+                        <p>© 2019 -
+                            <!-- -->
+                            2022<!-- -->
+                            Xmas Networks, Inc</p>
+                    </div>
+                    <div style="float: right;">
+                        <a href="#">隐私策略</a>&nbsp;&nbsp;&nbsp;
+                    <a href="#">服务条款</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

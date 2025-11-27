@@ -1,0 +1,76 @@
+﻿* {
+    padding: 0px;
+    margin: 0px;
+}
+
+
+#Navbar {
+    box-shadow: rgb(4 17 29 / 50%) 0px 0px 8px 0px;
+    height: 72px;
+    line-height: 72px;
+    position: sticky;
+    top: 0px;
+    z-index: 110;
+    background-color: rgba(0,55,110,1);
+}
+
+.NavbarLeft {
+    width: 37%;
+    height: 72px;
+    float: left;
+    font-size: 20px;
+    font-family: "微软雅黑";
+    font-weight: bold;
+    color: #eeeeee;
+}
+
+.NavbarRight {
+    width: 53%;
+    height: 72px;
+    float: right;
+    margin-right: 10%;
+    text-align: right;
+    font-family: "微软雅黑";
+}
+
+    .NavbarRight a {
+        margin-left: 60px;
+        font-size: 14px;
+        color: #eeeeee;
+        text-decoration: none;
+        transition: all 1s;
+    }
+
+        .NavbarRight a:hover {
+            font-size: 14px;
+            color: #cceeee;
+            text-decoration: underline;
+        }
+
+.NavbarImage {
+    padding-left: 5%;
+    width: 72px;
+    float: left;
+}
+
+#Content {
+    width: 100%;
+    height: auto;
+}
+
+#Foot {
+    width: 100%;
+    height: auto;
+    font-size: 16px;
+    background: rgba(0,55,110,0.90);
+}
+
+    #Foot a {
+        color: #eeeeee;
+        text-decoration: none;
+    }
+
+        #Foot a:hover {
+            color: #dddddd;
+            text-decoration: underline;
+        }

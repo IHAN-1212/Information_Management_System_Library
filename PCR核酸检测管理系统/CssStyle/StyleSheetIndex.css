@@ -1,0 +1,330 @@
+﻿* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body, p, ul, li, div, table, tr, td, a, img {
+    padding: 0px;
+    margin: 0px;
+}
+
+#menu {
+    width: 100%;
+    height: 50px;
+    background: #222222;
+    position: fixed;
+    top: 63px;
+}
+
+#menu_div {
+    width: 1280px;
+    height: 50px;
+    margin: 0px auto;
+}
+
+#menu_div_ul {
+    list-style: none;
+}
+
+    #menu_div_ul li {
+        width: 120px;
+        height: 50px;
+        text-align: center;
+        line-height: 50px;
+        display: inline-block;
+        float: left;
+    }
+
+        #menu_div_ul li a {
+            display: block;
+            text-decoration: none;
+            color: #FFFFFF;
+        }
+
+.haver {
+    background: #DC1720;
+}
+
+#homepage_additional {
+    width: 360px;
+    height: 1860px;
+    float: right;
+    background: rgba(52,52,52,0.90);
+}
+
+#homepage_content_left {
+    width: 920px;
+    height:600px;
+    margin-left:50px;
+    float: left;
+    background: rgba(255,255,255,0.95);
+}
+
+#content_one {
+    width: 900px;
+    height: 440px;
+    border-bottom: 1px solid #CCCCCC;
+    margin: 10px 0px;
+    padding: 20px 0px;
+}
+
+#content_two {
+    width: 900px;
+    height: 440px;
+    border-bottom: 1px solid #CCCCCC;
+    margin: 10px 0px;
+    padding: 20px 0px;
+}
+
+
+#content_three {
+    width: 900px;
+    height: 380px;
+    border-bottom: 1px solid #CCCCCC;
+    margin: 10px 0px;
+}
+
+#content_one_menu {
+    width: 178px;
+    height: 420px;
+    float: left;
+}
+
+#content_two_menu {
+    width: 178px;
+    height: 420px;
+    float: left;
+}
+
+#content_three_menu {
+    width: 178px;
+    height: 380px;
+    float: left;
+}
+
+#content_one_menu table td {
+    padding-right: 20px;
+    width: 178px;
+    height: 90px;
+    text-align: right;
+    color: #999999;
+    font-size: 15px;
+    border-right: 1px solid #CCC;
+    border-bottom: 1px solid #CCC;
+}
+
+#content_one_menu table .blue {
+    color: rgba(0,55,110,1);
+    border-right: 1px solid rgba(0,55,110,1);
+    border-bottom: 1px solid rgba(0,55,110,1);
+}
+
+#content_two_menu table td {
+    padding-right: 20px;
+    width: 180px;
+    height: 40px;
+    text-align: right;
+    line-height: 40px;
+    background: #EEEEEE;
+}
+
+#content_two_menu table .blue {
+    background: rgba(0,55,110,1);
+}
+
+
+
+#content_three_menu table td {
+    padding-right: 20px;
+    width: 180px;
+    height: 40px;
+    text-align: right;
+    line-height: 40px;
+    background: #EEEEEE;
+}
+
+#content_one_menu table .content_one_title {
+    width: 180px;
+    height: 60px;
+    border: none;
+    line-height: 40px;
+    font-size: 20px;
+    color: #FFFFFF;
+    background: rgba(0,55,110,1);
+}
+
+#content_two_menu table .content_two_title {
+    width: 180px;
+    height: 60px;
+    line-height: 40px;
+    font-size: 20px;
+    color: #FFFFFF;
+    background: rgba(0,55,110,1);
+}
+
+
+#content_three_menu table .content_three_title {
+    width: 180px;
+    height: 60px;
+    line-height: 40px;
+    font-size: 20px;
+    color: #FFFFFF;
+    background: rgba(0,55,110,1);
+}
+
+#content_one_menu table .content_one_title em {
+    color: #CCC;
+    font-size: 5px;
+}
+
+#content_two_menu table .content_two_title em {
+    color: #CCC;
+    font-size: 5px;
+}
+
+
+
+#content_three_menu table .content_three_title em {
+    color: #CCC;
+    font-size: 5px;
+}
+
+#content_one_screen {
+    width: 720px;
+    height: 420px;
+    float: right
+}
+
+#content_two_screen {
+    width: 720px;
+    height: 420px;
+    float: right
+}
+
+
+#content_three_screen {
+    width: 720px;
+    height: 420px;
+    float: right
+}
+
+.one_pic {
+    border: 1px solid #000000;
+    width: 640px;
+    height: 380px;
+    margin: 20px auto;
+}
+
+.one_pic_hide {
+    border: 1px solid #000000;
+    width: 640px;
+    height: 380px;
+    margin: 20px auto;
+    display: none;
+}
+
+.one_pic .img {
+    width: 640px;
+    height: 380px;
+}
+
+.two_text {
+    width: 680px;
+    height: 400px;
+    margin: 10px auto;
+}
+
+    .two_text h4 {
+        font-size: 18px;
+        padding: 5px;
+    }
+
+    .two_text img {
+        width: 380px;
+        height: 260px;
+        margin: 10px;
+        float: left;
+    }
+
+    .two_text p {
+        margin: 30px auto;
+        line-height: 30px;
+        font-size: 16px;
+    }
+
+.two_text_hide {
+    width: 640px;
+    height: 380px;
+    margin: 20px auto;
+    display: none;
+}
+
+
+
+#content_two_menu table .content_two_blank {
+    width: 180px;
+    height: 40px;
+    background: rgba(255,255,255,0);
+}
+
+
+#content_three_screen_center {
+    width: 640px;
+    height: 320px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+    #content_three_screen_center .cfsbo_div {
+        width: 300px;
+        height: 320px;
+        float: left;
+        margin: 0px 10px;
+    }
+
+        #content_three_screen_center .cfsbo_div .cfsbo_div_text {
+            width: 298px;
+            height: 160px;
+            border: 1px solid #CCCCCC;
+            border-bottom: none;
+        }
+
+            #content_three_screen_center .cfsbo_div .cfsbo_div_text h2 {
+                font-weight: lighter;
+                font-family: "宋体";
+                text-align: center;
+                margin-top: 50px;
+            }
+
+            #content_three_screen_center .cfsbo_div .cfsbo_div_text div {
+                width: 80px;
+                height: 32px;
+                margin: 20px auto;
+            }
+
+                #content_three_screen_center .cfsbo_div .cfsbo_div_text div img {
+                    width: 20px;
+                    height: 20px;
+                    margin-right: 5px;
+                }
+
+                #content_three_screen_center .cfsbo_div .cfsbo_div_text div a {
+                    color: #BBBBBB;
+                    font-size: 16px;
+                    cursor: pointer;
+                }
+
+                    #content_three_screen_center .cfsbo_div .cfsbo_div_text div a:hover {
+                        color: #DC1720;
+                    }
+
+        #content_three_screen_center .cfsbo_div .cfsbo_div_pic {
+            width: 300px;
+            height: 160px;
+        }
+
+            #content_three_screen_center .cfsbo_div .cfsbo_div_pic img {
+                width: 300px;
+                height: 160px;
+            }
+
